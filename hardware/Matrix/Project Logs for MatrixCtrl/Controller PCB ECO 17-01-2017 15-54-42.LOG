@@ -1,0 +1,6 @@
+Change Component Footprint: Designator=R1 Old Footprint=6-0805_N New Footprint=AXIAL-0.3
+Change Component Footprint: Designator=C1 Old Footprint=6-0805_N New Footprint=RAD-0.3
+Change Component Designator: OldDesignator=A NewDesignator=CON3
+Change Component Designator: OldDesignator=C NewDesignator=CON2
+Added Pin To Net: NetName=NetCON4_2 Pin=U1-24
+Added Room: Name=Controller

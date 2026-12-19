@@ -1,0 +1,4 @@
+Replace Part CON6 MiniFit1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MiniFit1x2 from Connectors_MiniFits.SchLib
+Replace Part CON7 MicroFit1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MicroFit1x2 from Connectors_MicroFits.SchLib
+Replace Part CON8 MicroFit1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MicroFit1x2 from Connectors_MicroFits.SchLib
+Replace Part L1 Inductor_33uH in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with Inductor_33uH from Inductors.SchLib

@@ -1,0 +1,46 @@
+Removed Pin From Net: NetName=5V Pin=C9-1
+Removed Pin From Net: NetName=GND Pin=C9-2
+Removed Pin From Net: NetName=GND Pin=CON7-1
+Removed Pin From Net: NetName=BAT Pin=CON7-2
+Removed Member From Class: ClassName=PowerSupply Member=C9
+Removed Member From Class: ClassName=PowerSupply Member=CON7
+Change Component Footprint: Designator=C5 Old Footprint=CAPC2012L New Footprint=CAPC2012M
+Change Component Footprint: Designator=C6 Old Footprint=CAPC2012L New Footprint=CAPC2012M
+Change Component Footprint: Designator=C7 Old Footprint=CAPC2012L New Footprint=CAPC2012M
+Change Component Footprint: Designator=C8 Old Footprint=CAPC2012L New Footprint=CAPC2012M
+Change Component Footprint: Designator=C10 Old Footprint=CAPC2012L New Footprint=CAPC2012M
+Change Component Footprint: Designator=C2 Old Footprint=CAPC2012N New Footprint=CAPC2012M
+Change Component Footprint: Designator=C4 Old Footprint=CAPC2012N New Footprint=CAPC2012M
+Change Component Footprint: Designator=D1 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=D2 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=D6 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R1 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R2 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R3 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R4 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R5 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R12 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R13 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R14 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R15 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R16 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R17 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R18 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R19 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R20 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R21 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R22 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R23 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R24 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R25 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R26 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R27 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=R28 Old Footprint=RESC2012L New Footprint=RESC2012M
+Change Component Footprint: Designator=U4 Old Footprint=SOC008 New Footprint=SOIC127P600-8AL
+Change Component Footprint: Designator=D4 Old Footprint=SOD123 New Footprint=SMA
+Added Component: Designator=C?(PCBComponent_1)
+Added Component: Designator=CON?(MiniFit1X2)
+Added Pin To Net: NetName=GND Pin=CON?-1
+Added Pin To Net: NetName=BAT Pin=CON?-2
+Added Member To Class: ClassName=PowerSupply Member=Component C? AEC_10uF
+Added Member To Class: ClassName=PowerSupply Member=Component CON? Mini fit 1x2

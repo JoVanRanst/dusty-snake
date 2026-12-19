@@ -1,0 +1,6 @@
+Replace Part CON? SimpleHoles_5 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with SimpleHoles_5 from Connectors.SchLib
+Replace Part M* ESP8266 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with ESP8266 from Modules.SchLib
+Replace Part R* Resistor in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with Resistor from Passif.SchLib
+Replace Part R* Resistor in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with Resistor from Passif.SchLib
+Replace Part R* Resistor in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with Resistor from Passif.SchLib
+Replace Part U* PIC16(L)F18325 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with PIC16(L)F18325 from Chips.SchLib

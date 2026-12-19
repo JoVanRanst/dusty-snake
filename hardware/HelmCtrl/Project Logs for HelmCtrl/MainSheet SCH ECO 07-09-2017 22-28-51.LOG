@@ -1,0 +1,25 @@
+Replace Part C1 MLCC_10pF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with MLCC_10pF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C? MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C? MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part CON1 HDR1x5 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with HDR1x5 from Connectors_Pins.SchLib
+Replace Part CON2 FHDR1x6 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with FHDR1x6 from Connectors_PinsFemale.SchLib
+Replace Part CON3 HDR1x5 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with HDR1x5 from Connectors_Pins.SchLib
+Replace Part CON4 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part CON5 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part CON6 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part D1 Basic led 0805 footprint in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with Basic led 0805 footprint from Diodes.SchLib
+Replace Part D2 Basic led 0805 footprint in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with Basic led 0805 footprint from Diodes.SchLib
+Replace Part R1 E12_820R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_820R from E12 series.SchLib
+Replace Part R2 E12_820R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_820R from E12 series.SchLib
+Replace Part R3 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R4 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R5 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R? E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with E12_10k from E12 series.SchLib
+Replace Part SW1 PushButton 3x3mm in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with PushButton 3x3mm from ButtonsSwitches.SchLib
+Replace Part SW2 PushButton 3x3mm in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with PushButton 3x3mm from ButtonsSwitches.SchLib
+Replace Part U1 PIC16(L)F18345 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\MainSheet.SchDoc with PIC16(L)F18345 from Chips.SchLib

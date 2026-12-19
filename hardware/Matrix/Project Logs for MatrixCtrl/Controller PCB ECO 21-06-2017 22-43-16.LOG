@@ -1,0 +1,9 @@
+Change Component DesignItemId : Designator=CON1 Old DesignItemId=SimpleHoles_5 New DesignItemId=HDR1x5
+Change Component DesignItemId : Designator=CON4 Old DesignItemId=SimpleHoles_5 New DesignItemId=HDR1x5
+Change Component DesignItemId : Designator=CON2 Old DesignItemId=SimpleHoles_8 New DesignItemId=HDR1x8
+Change Component DesignItemId : Designator=CON3 Old DesignItemId=SimpleHoles_8 New DesignItemId=HDR1x8
+Change Component Footprint: Designator=CON1 Old Footprint=SimpleHoles5_D1_I3 New Footprint=HDR1X5
+Change Component Footprint: Designator=CON4 Old Footprint=SimpleHoles5_D1_I3 New Footprint=HDR1X5
+Change Component Footprint: Designator=CON2 Old Footprint=SimpleHoles8_D1_I3 New Footprint=HDR1X8
+Change Component Footprint: Designator=CON3 Old Footprint=SimpleHoles8_D1_I3 New Footprint=HDR1X8
+Added Room: Name=Controller

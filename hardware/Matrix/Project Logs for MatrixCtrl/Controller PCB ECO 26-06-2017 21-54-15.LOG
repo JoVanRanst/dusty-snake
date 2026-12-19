@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=VCC Pin=R1-1
+Change Component DesignItemId : Designator=R1 Old DesignItemId=Res1 New DesignItemId=1_10_E12
+Change Component Comment : Designator=R1 Old Comment=Res1 New Comment=1ohm
+Change Component Description : Designator=R1 Old Description=Resistor New Description=Basic E12, 1ohm, resistor with 10% tolerance
+Change Component Library : Designator=R1 Old Library=Miscellaneous Devices.IntLib New Library=E12 series.SchLib
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Net: Name=NetR1_1

@@ -1,0 +1,23 @@
+Replace Part C2 MLCC_1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C3 MLCC_4.7uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_4.7uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C4 MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C5 MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C6 MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C7 MLCC_10uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_10uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part C8 MLCC_0.1uF in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MLCC_0.1uF from Multi Layer Ceramic Capacitors.SchLib
+Replace Part CON7 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part CON8 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part CON9 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part D3 MMSZ5231-V in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with MMSZ5231-V from Diodes.SchLib
+Replace Part D4 SS24FL in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with SS24FL from Diodes.SchLib
+Replace Part L1 Inductor_33uH in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with Inductor_33uH from Inductors.SchLib
+Replace Part LED_0805 Basic led 0805 footprint in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with Basic led 0805 footprint from Diodes.SchLib
+Replace Part R10 E12_270k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_270k from E12 series.SchLib
+Replace Part R11 E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_10k from E12 series.SchLib
+Replace Part R12 E12_820R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_820R from E12 series.SchLib
+Replace Part R13 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R14 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R15 E12_1R in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_1R from E12 series.SchLib
+Replace Part R16 E12_10k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with E12_10k from E12 series.SchLib
+Replace Part U2 LM25011 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with LM25011 from Chips.SchLib
+Replace Part U3 NCP1117LP_3V3 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\PowerSupply.SchDoc with NCP1117LP_3V3 from Chips.SchLib

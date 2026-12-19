@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=U4 Old Footprint=SOIC127P600-8AL New Footprint=SOC008
+Added Room: Name=Comm
+Added Room: Name=MainSheet
+Added Room: Name=Memory
+Added Room: Name=PowerSupply

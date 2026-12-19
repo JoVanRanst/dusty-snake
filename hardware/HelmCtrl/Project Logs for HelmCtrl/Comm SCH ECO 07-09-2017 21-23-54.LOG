@@ -1,0 +1,4 @@
+Replace Part CON10 HDR1x2 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\Comm.SchDoc with HDR1x2 from Connectors_Pins.SchLib
+Replace Part M1 ESP8266 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\Comm.SchDoc with ESP8266 from Modules.SchLib
+Replace Part R17 E12_1k in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\Comm.SchDoc with E12_1k from E12 series.SchLib
+Replace Part R18 E12_1k8 in D:\JVRDesign\Projects\Current\Daft Punk\Hardware\HelmCtrl\Comm.SchDoc with E12_1k8 from E12 series.SchLib

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=NetR7_2 Pin=R8-2
+Added Pin To Net: NetName=NetR6_2 Pin=R8-2
+Added Room: Name=MainSheet
+Added Room: Name=PowerSupply
